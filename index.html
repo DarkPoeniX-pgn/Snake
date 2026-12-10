@@ -121,11 +121,11 @@ function reset() {
 function startGame() {
   if (started) return;
   started = true;
-  gameLoop = setInterval(update, 120);
+  gameLoop = setInterval(update, 220); // langsamer gemacht (vorher 120)
 }
 
 function setDirection(x, y) {
-  if (direction.x === -x && direction.y === -y) return; // keine 180°-Drehung
+  if (direction.x === -x && direction.y === -y) return;
   nextDirection = {x, y};
   startGame();
 }
